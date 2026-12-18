@@ -48,5 +48,10 @@
 		"name": "CavePvP",
 		"ip": "cavepvp.com",
 		"type": "PC"
+	},
+	{
+		"name": "Money Teams",
+		"ip": "teams.smp.money",
+		"type": "PC"
 	}
 ]
