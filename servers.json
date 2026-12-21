@@ -30,8 +30,8 @@
 		"type": "PC"
 	},
 	{
-		"name": "Strafe",
-		"ip": "strafepvp.cc",
+		"name": "Arcane",
+		"ip": "arcane.cc",
 		"type": "PC"
 	},
 	{
@@ -45,8 +45,8 @@
 		"type": "PC"
 	},
 	{
-		"name": "CavePvP",
-		"ip": "cavepvp.com",
+		"name": "ViperMC",
+		"ip": "vipermc.net"
 		"type": "PC"
 	},
 	{
