@@ -46,12 +46,17 @@
 	},
 	{
 		"name": "ViperMC",
-		"ip": "vipermc.net",
+		"ip": "play.vipermc.net",
 		"type": "PC"
 	},
 	{
 		"name": "Money Teams",
 		"ip": "teams.smp.money",
+		"type": "PC"
+	},
+	{
+		"name": "Nasa",
+		"ip": "nasa.gg",
 		"type": "PC"
 	}
 ]
